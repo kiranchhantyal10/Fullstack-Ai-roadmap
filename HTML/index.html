@@ -38,8 +38,57 @@
     </ol>
     </section>
     <a href="https://github.com/">Visit GitHub</a>
+    <table>
+        <tr>
+            <thead><th>Technology</th>
+            <th>Status</th>
+            <th>Progress</th></thead>
+        </tr>
+        <tbody>
+        <tr><td>HTML</td>
+        <td>Learning</td>
+        <td>25%</td></tr>
+        <tr>
+            <td>CSS</td>
+            <td>Not Started</td>
+            <td>0%</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>Not Started</td>
+            <td>0%</td>
+        </tr>
+        </tbody>
+    </table><br><br>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" name="name" value="name" required><br>
+        <label for="email">Email:</label>
+        <input type="email" value="email" required><br>
+        Preferred Technology:
+        <select name="technology">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select><br>
+        Which technologies are you interested in learning?<br>
+        <label for="html"><input type="checkbox" name="technologies" value="html">HTML</label>
+        <label for="css"><input type="checkbox" name="technologies" value="css">CSS</label>
+        <label for="javascript"><input type="checkbox" name="technologies" value="javascript">JavaScript</label><br>
+        How would you rate my portfolio?<br>
+        <label for="1">Excellent<input type="radio" name="rating" value="1"></label>
+        <label for="2">Good<input type="radio" name="rating" value="2"></label>
+        <label for="3">Needs Work<input type="radio" name="rating" value="3"></label><br>
+        Contact Date:
+        <input type="date" name="contact_date"><br>
+        <label for="msg">Message:</label>
+        <textarea name="msg"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
 </main>
 
-<footer><p>My Portfolio</p></footer>
+<footer>
+    <p>My Portfolio</p>
+</footer>
 </body>
 </html>
