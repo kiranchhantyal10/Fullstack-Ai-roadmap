@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY First Website</title>
+
+</head>
+<body>
+    <img src="images/profile.avif" alt="Profile Picture" width="300">
+    <header><h1>Kiran Chhantyal</h1></header>
+    <nav>
+        <a href="about.html">About Page</a>
+        <a href="#skills">My Skills</a>
+        <a href="#goals">My Learning Goals</a>
+    </nav>
+    <main>
+    <p>This is my first website</p>
+    <section id="about">
+    <h2>About Me</h2>
+    <p>I am learning web development.</p>
+    </section>
+    <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+    </section>
+
+    <section id="goals">
+    <h2>My Learning Goals</h2>
+    <ol>
+        <li>Master HTML</li>
+        <li>Learn CSS</li>
+        <li>Become a Full-Stack Developer</li>
+    </ol>
+    </section>
+    <a href="https://github.com/" target="_blank">Visit GitHub</a>
+    <table>
+        <tr>
+            <thead><th>Technology</th>
+            <th>Status</th>
+            <th>Progress</th></thead>
+        </tr>
+        <tbody>
+        <tr><td>HTML</td>
+        <td>Learning</td>
+        <td>25%</td></tr>
+        <tr>
+            <td>CSS</td>
+            <td>Not Started</td>
+            <td>0%</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>Not Started</td>
+            <td>0%</td>
+        </tr>
+        </tbody>
+    </table><br><br>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" name="name" value="name" required><br>
+        <label for="email">Email:</label>
+        <input type="email" value="email" required><br>
+        Preferred Technology:
+        <select name="technology">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select><br>
+        Which technologies are you interested in learning?<br>
+        <label for="html"><input type="checkbox" name="technologies" value="html">HTML</label>
+        <label for="css"><input type="checkbox" name="technologies" value="css">CSS</label>
+        <label for="javascript"><input type="checkbox" name="technologies" value="javascript">JavaScript</label><br>
+        How would you rate my portfolio?<br>
+        <label for="1">Excellent<input type="radio" name="rating" value="1"></label>
+        <label for="2">Good<input type="radio" name="rating" value="2"></label>
+        <label for="3">Needs Work<input type="radio" name="rating" value="3"></label><br>
+        Contact Date:
+        <input type="date" name="contact_date"><br>
+        <label for="msg">Message:</label>
+        <textarea name="msg"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</main>
+
+<footer>
+    <p>My Portfolio</p>
+</footer>
+</body>
+</html>
