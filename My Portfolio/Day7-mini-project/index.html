@@ -8,6 +8,14 @@
 <body>
     <h1>Kiran's Learning Dashboard</h1>
     <p> Building skills today for a better tomorrow. </p>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#learning-progress">Learning Progress</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
     <h2>Kiran Chhantyal</h2>
     <p>Aspiring Full-stack Developer and Ai Engineer.</p>
@@ -35,5 +43,85 @@
         <li>Develop and launch an Ai-powered product.</li>
 
     </ol>
+    <h2>Learning Progress</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Current Topic</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Fundamentals</td>
+            <td>Completed</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Introduction</td>
+            <td>Upcoming</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>Fundamentals</td>
+            <td>In Progress</td>
+
+        </tr>
+        
+        <tr>
+            <td>React</td>
+            <td>Components</td>
+            <td>Not Started</td>
+        </tr>
+        <tr>
+            <td>Python</td>
+            <td>Basics</td>
+            <td>Planned</td>
+        </tr>
+    </table>
+    <form>
+        <h2>Choose your Learning Path</h2>
+        <p>Select the course you are most interested in learning next.</p>
+        <select>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="react">React</option>
+            <option value="python">Python</option>
+            <option value="Ai Engineering">Ai Engineering</option>
+        </select>
+        <section>
+        <h2>Share Your Feedback</h2>
+        <p>Help me improve this learning dashboard by sharing your thoughts.</p>
+        <label for="name">Your Name:</label>
+        <input type="text" name="name" placeholder="Your Name">
+        <label for="email">Your Email:</label>
+        <input type="email" name="email" placeholder="Your Email">
+        <label for="feedback">Your Feedback:</label>
+        <textarea name="feedback" placeholder="Your Feedback"></textarea>
+        <button type="submit">Submit</button>
+        </section>
+
+        <section>
+        <h2>Which learning method do you prefer?</h2>
+        <label><input type="radio" name="learning-method" value="video"> Video Tutorials</label>
+        <label><input type="radio" name="learning-method" value="reading"> Reading Documentation</label>
+        <label><input type="radio" name="learning-method" value="projects"> Practical Projects</label>
+        </section>
+
+        <section>
+            <h2>Which technologies interest you?</h2>
+            <label><input type="checkbox" name="technologies" value="frontend development"> Frontend Development</label>
+            <label><input type="checkbox" name="technologies" value="backend development"> Backend Development</label>
+            <label><input type="checkbox" name="technologies" value="artificial intelligence"> Artificial Intelligence</label>
+            <label><input type="checkbox" name="technologies" value="Mobile App Development"> Mobile App Development</label>
+        </section>
+
+        <footer>
+            <p>© 2026 Kiran's Learning Dashboard. All rights reserved.</p>
+        </footer>
+
+
+    
+    </form>
 </body>
 </html>
