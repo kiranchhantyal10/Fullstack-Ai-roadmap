@@ -3,7 +3,25 @@ body {
     font-family: Arial, sans-serif;
 }
 
+.tagline {
+    font-size: 18px;
+    color: gray;
+}
 h1 {
     color: darkblue;
    
-}   
+}  
+
+#main-title{
+    color:darkblue;
+
+}
+
+* {
+    box-sizing: border-box;
+
+}
+
+h2,p{
+    line-height: 1.6;
+}
