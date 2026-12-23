@@ -38,7 +38,7 @@
         <li>Become a Full-Stack Developer</li>
     </ol>
     </section>
-    <a href="https://github.com/" target="_blank">Visit GitHub</a>
+    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
     <table>
         <thead>
         <tr>
@@ -47,7 +47,7 @@
             <th>Progress</th>
         </tr>
         </thead>
-        
+
         <tbody>
         <tr><td>HTML</td>
         <td>Learning</td>
@@ -66,9 +66,9 @@
     </table><br><br>
     <form>
         <label for="name">Name:</label>
-        <input type="text" name="name" value="name" required><br>
+        <input type="text" name="name" value="name" id="name" required><br>
         <label for="email">Email:</label>
-        <input type="email" value="email" required><br>
+        <input type="email" value="email" id="email" required><br>
         Preferred Technology:
         <select name="technology">
             <option value="html">HTML</option>
@@ -80,13 +80,13 @@
         <label for="css"><input type="checkbox" name="technologies" value="css">CSS</label>
         <label for="javascript"><input type="checkbox" name="technologies" value="javascript">JavaScript</label><br>
         How would you rate my portfolio?<br>
-        <label for="1">Excellent<input type="radio" name="rating" value="1"></label>
-        <label for="2">Good<input type="radio" name="rating" value="2"></label>
-        <label for="3">Needs Work<input type="radio" name="rating" value="3"></label><br>
+        <label for="1">Excellent<input type="radio" name="rating" value="1" id="1"></label>
+        <label for="2">Good<input type="radio" name="rating" value="2" id="2"></label>
+        <label for="3">Needs Work<input type="radio" name="rating" value="3" id="3"></label><br>
         Contact Date:
         <input type="date" name="contact_date"><br>
         <label for="msg">Message:</label>
-        <textarea name="msg"></textarea><br>
+        <textarea name="msg" id="msg"></textarea><br>
         <button type="submit">Submit</button>
     </form>
 </main>
