@@ -40,7 +40,9 @@ nav a {
 }
 
    .profile-card {
-    margin: 20px 30px;
+    margin: 20px 30px auto;
     padding: 15px 25px 35px;
     border: 2px solid #1E3A8A;
+    width: 400px;
+    height: 200px;
 }
