@@ -3,8 +3,9 @@ body {
     font-family: Arial, sans-serif;
 }
 
-.tagline {
+#tagline {
     font-size: 18px;
+    font-weight: 500;
     color: gray;
 }
 h1 {
@@ -13,6 +14,10 @@ h1 {
 }  
 
 #main-title{
+    font-size: 36px;
+    font-weight: 700;
+    font-family: Arial, sans-serif;
+    text-align: center;
     color:#1E3A8A;
 
 }
@@ -24,4 +29,8 @@ h1 {
 
 h2,p{
     line-height: 1.6;
+}
+
+nav a {
+    text-decoration: none;
 }
