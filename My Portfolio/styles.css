@@ -103,12 +103,24 @@ body > img {
 
 .projects-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    margin: 30px auto;
     max-width: 800px;
     width: 100%;
+    margin: 30px auto;
     box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
 }
 .project {
     background-color: #1E3A8A;
@@ -116,9 +128,4 @@ body > img {
     padding: 20px;
     text-align: center;
     border-radius: 8px;
-}
-@media (max-width: 600px) {
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
 }
