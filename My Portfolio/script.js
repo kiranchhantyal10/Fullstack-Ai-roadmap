@@ -49,3 +49,28 @@ let hasTicket = false;
 console.log(AGE >= 18 && hasID);
 console.log(hasTicket || hasID);
 console.log(!hasTicket);
+
+let Score = 65;
+
+if (Score >= 80) {
+    console.log("Grade: A");
+} else if (Score >= 70) {
+    console.log("Grade: B");
+} else if (Score >= 50) {
+    console.log("Grade: C");
+} else {
+    console.log("Grade: Fail");
+}
+
+let username = "admin";
+let password = "12345";
+
+if (username === "admin" && password === "12345") {
+    console.log("Login successful");
+} else if (username !== "admin" && password === "12345") {
+    console.log("Invalid username");
+} else if (username === "admin" && password !== "12345") {
+    console.log("Invalid password");
+} else {
+    console.log("Invalid username and password");
+}
